@@ -16,28 +16,7 @@
 
     <p id="ketQua"></p>
 
-    <script>
-        function kiemTra() {
-            let year = Number(document.getElementById("year").value);
-            let isLeapYear = false;
-
-            if (year % 400 == 0) {
-                isLeapYear = true;
-            } else if (year % 4 == 0 && year % 100 != 0) {
-                isLeapYear = true;
-            } else {
-                isLeapYear = false;
-            }
-
-            if (isLeapYear) {
-                document.getElementById("ketQua").innerHTML =
-                    year + " là năm nhuận";
-            } else {
-                document.getElementById("ketQua").innerHTML =
-                    year + " không phải là năm nhuận";
-            }
-        }
-    </script>
+    <script src="js.js"></script>
 
 </body>
 </html>
